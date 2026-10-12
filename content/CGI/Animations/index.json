@@ -1,59 +1,11 @@
 {
     "about":"My animated projects",
-    "description":"My animated projects. Both lazy and with effort. So far, all of them are made using Blender. No descriptions yet.",
+    "description":"I am no longer actively working on animation projects. I've removed direct links to them from this website since they don't seem very presentable, and because I don't intend to go into computer animation professionally. Not anymore at least, since I've focused more on software. If you want to see them anyways, a playlist is linked below.",
     "links":[
         {
             "type":"url", 
-            "name":"D&D characters animated over Lord of The Rings (Dec 2025) (YouTube)", 
-            "link":"https://www.youtube.com/watch?v=Mv0eWGQJxk4"
-        },
-
-        {
-            "type":"url", 
-            "name":"The New Randy (Sept 2025) (YouTube)", 
-            "link":"https://www.youtube.com/watch?v=bzz6GZ3c-oI"
-        },
-
-        {
-            "type":"url", 
-            "name":"Forgetful Clown Breaks Into His Own Home and Tries to Steal Furniture (Apr 2025) (YouTube)", 
-            "link":"https://www.youtube.com/watch?v=5gffb11y3Xk"
-        },
-
-        {
-            "type":"url", 
-            "name":"This animation sucks (May 2024) (YouTube)", 
-            "link":"https://www.youtube.com/watch?v=tI36J8Nk9lg"
-        },
-
-        {
-            "type":"url", 
-            "name":"c a r b o h y d r a t i o n (Apr 2024) (YouTube)", 
-            "link":"https://www.youtube.com/watch?v=Oll5HUi5V5s&pp=0gcJCcYJAYcqIYzv"
-        },
-
-        {
-            "type":"url", 
-            "name":"Ragdoll Animation (Mar 2024) (YouTube)", 
-            "link":"https://www.youtube.com/watch?v=xTC6qQiOO20"
-        },
-
-        {
-            "type":"url", 
-            "name":"I was too lazy to finish this but I'm posting it anyways (Mar 2024) (YouTube)", 
-            "link":"https://www.youtube.com/watch?v=LIX4TDEQpNE"
-        },
-
-        {
-            "type":"url", 
-            "name":"Blender Clothing Simulation Thing (Jan 2024) (YouTube)", 
-            "link":"https://www.youtube.com/watch?v=TeT4y29CEBc"
-        },
-
-        {
-            "type":"url", 
-            "name":"Test Animation (Jan 2024) (YouTube)", 
-            "link":"https://www.youtube.com/watch?v=NpLExR1lza4"
+            "name":"I want to see them anyways", 
+            "link":"https://www.youtube.com/playlist?list=PLj-ERTQdAHz1M88uFb8xRAft1_XxBZrZd"
         }
     ],
 
