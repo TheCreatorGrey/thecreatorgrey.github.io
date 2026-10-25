@@ -1,6 +1,6 @@
 @font-face {
     font-family: "NeatInk";
-    src: url(./assets/NeatInk.otf);
+    src: url(/assets/NeatInk.otf);
 }
 
 html {

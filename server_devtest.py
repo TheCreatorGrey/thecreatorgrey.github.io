@@ -1,16 +1,32 @@
-# THIS IS A TEST AND WILL NOT BE USED FOR PUBLIC ACCESS IN ITS CURRENT STATE
+# THIS IS A TEST SERVER AND WILL NOT BE USED FOR PUBLIC ACCESS
 
 import http
 import http.server
 import signal
 import sys
 
+from site_handler import processRequest
+
 
 running = True
 
 class Handler(http.server.SimpleHTTPRequestHandler):
     def __init__(self, *args, **kwargs):
-        super().__init__(*args, directory="public", **kwargs)
+        super().__init__(*args, **kwargs)
+
+    def do_GET(self):
+        response = processRequest(self.command, self.path, self.headers)
+
+        self.send_response(response["code"])
+
+        for header in response["headers"]:
+            self.send_header(header, response["headers"][header])
+        self.end_headers()
+
+        self.wfile.write(response["body"])
+
+        print(response)
+
 
 
 print("Server is running now")
