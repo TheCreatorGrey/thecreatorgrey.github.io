@@ -1,0 +1,37 @@
+{
+    "about":"A collection of short, incomplete, and experimental tracks",
+    "description":"A collection of unnamed and experimental tracks",
+    "links":[
+        {
+            "type":"url", 
+            "name":"String Mini Beat (Mar 2025) (YouTube)", 
+            "link":"https://www.youtube.com/watch?v=Hp-abPWpsN4"
+        },
+
+        {
+            "type":"url", 
+            "name":"Desolate Loop (Jan 2025) (YouTube)", 
+            "link":"https://www.youtube.com/watch?v=1yOfSfGuP5k"
+        },
+
+        {
+            "type":"url", 
+            "name":"Filters are Powerful (Dec 2024) (YouTube)", 
+            "link":"https://www.youtube.com/watch?v=U9lMUSQN_-o"
+        },
+
+        {
+            "type":"url", 
+            "name":"Beginner Beat (Dec 2024) (YouTube)", 
+            "link":"https://www.youtube.com/watch?v=lze6zfd69Fw"
+        }
+    ],
+
+    "styling":{
+        "text_color":[255, 255, 255],
+        "bg_size":500,
+        "background":"/assets/backgrounds/LMMS_tracks.png",
+        "column_color":[80, 160, 80, 0.9],
+        "column_border_color":[0, 255, 0, 1]
+    }
+}

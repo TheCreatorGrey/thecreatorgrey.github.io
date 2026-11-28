@@ -1,0 +1,16 @@
+{
+    "about":"My attempts at music production",
+    "description":"My attempts at music production. It's probably been a year since I've opened LMMS with the intent of actually making anything, but I might as well put these here.",
+    "branches":[
+        "Singles",
+        "Experimental"
+    ],
+
+    "styling":{
+        "text_color":[255, 255, 255],
+        "bg_size":500,
+        "background":"/assets/backgrounds/LMMS_tracks.png",
+        "column_color":[80, 160, 80, 0.9],
+        "column_border_color":[0, 255, 0, 1]
+    }
+}
